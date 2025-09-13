@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reza Sinatria</title>
+
+    <!-- Tailwind CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/about.css" />
+    <link rel="stylesheet" href="./CSS/project.css" />
+    <link rel="stylesheet" href="./CSS/achievement.css" />
+    <link rel="stylesheet" href="./CSS/contact.css" />
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script
+      src="https://kit.fontawesome.com/your-fontawesome-key.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- ===== Navbar Section ===== -->
+    <header class="navbar">
+      <div class="logo"><i class="fa-solid fa-code"></i> Reza Sinatria</div>
+      <nav>
+        <ul>
+          <li>
+            <a href="#home" class="active"
+              ><i class="fa-solid fa-house"></i> Home</a
+            >
+          </li>
+          <li>
+            <a href="#about"><i class="fa-solid fa-user"></i> About</a>
+          </li>
+          <li>
+            <a href="#projects"
+              ><i class="fa-solid fa-diagram-project"></i> Projects</a
+            >
+          </li>
+          <li>
+            <a href="#achievements"
+              ><i class="fa-solid fa-trophy"></i> Achievements</a
+            >
+          </li>
+          <li>
+            <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ===== Home Section ===== -->
+    <section id="home">
+      <div
+        class="home-container flex flex-col md:flex-row items-center justify-between px-6 py-16"
+      >
+        <!-- Left (Text) -->
+        <div class="home-text md:w-1/2 mb-8 md:mb-0">
+          <h1 class="text-4xl font-bold mb-4">
+            Hi, I’m
+            <span class="highlight text-blue-500">Reza Sinatria</span> 👋
+          </h1>
+          <h2 class="text-2xl mb-4"><span id="typing"></span></h2>
+          <p class="text-gray-300 mb-6">
+            I am a DevOps and Network Engineer specializing in building reliable
+            infrastructures and automated workflows. I design and manage modern
+            systems that are secure, scalable, and efficient, bridging
+            development and operations to deliver seamless digital experiences.
+          </p>
+          <div class="buttons flex gap-4 mb-6">
+            <a
+              href="#projects"
+              class="btn-primary px-4 py-2 rounded bg-blue-600 hover:bg-blue-500 text-white transition"
+              >🚀 Explore My Work</a
+            >
+            <a
+              href="cv.pdf"
+              class="btn-outline px-4 py-2 rounded border border-white hover:bg-white hover:text-gray-900 transition"
+              >📄 Download My CV</a
+            >
+          </div>
+          <div class="stats flex gap-6 text-gray-400">
+            <p>🚀 10+ Projects</p>
+            <p>☁️ 3+ Cloud Providers</p>
+            <p>🔧 5+ DevOps Tools</p>
+          </div>
+        </div>
+
+        <!-- Right (Profile + Icons) -->
+        <div class="home-image md:w-1/2 flex flex-col items-center">
+          <div class="profile-pic mb-6">
+            <img
+              src="images/robet.png"
+              alt="Profile Photo"
+              class="rounded-full w-48 h-48 object-cover"
+            />
+          </div>
+          <div class="devops-icons flex gap-4 flex-wrap justify-center">
+            <img src="icons/docker.png" alt="Docker" class="icon w-12 h-12" />
+            <img
+              src="icons/mikrotik.png"
+              alt="Mikrotik"
+              class="icon w-12 h-12"
+            />
+            <img src="icons/aws.png" alt="AWS" class="icon w-12 h-12" />
+            <img src="icons/cisco.png" alt="Cisco" class="icon w-12 h-12" />
+            <img src="icons/ubuntu.png" alt="Linux" class="icon w-12 h-12" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About Section ===== -->
+
+    <link rel="stylesheet" href="../CSS/about.css" />
+    <section id="about" class="about-section px-6 py-16 bg-gray-800 text-white">
+      <h2 class="text-3xl font-bold mb-8 flex items-center gap-2">
+        <i class="fas fa-user-circle"></i> About Me
+      </h2>
+      <div class="about-grid md:grid md:grid-cols-2 gap-8">
+        <!-- Foto -->
+        <div class="about-photo">
+          <img
+            src="images/profile.jpg"
+            alt="Reza Sinatria"
+            class="rounded-lg"
+          />
+        </div>
+
+        <!-- Personal Info -->
+        <div class="about-box personal mb-6">
+          <h3 class="text-xl font-semibold mb-4">
+            <i class="fas fa-info-circle"></i> Personal Info
+          </h3>
+          <ul class="text-gray-300">
+            <li>
+              <i class="fas fa-user"></i> <strong>Name</strong> Muhammad Reza
+              Sinatria
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <strong>Email:</strong> mrezasinatria.com
+            </li>
+            <li>
+              <i class="fas fa-phone"></i> <strong>Phone:</strong> +62 821 1723
+              1605
+            </li>
+            <li>
+              <i class="fa-solid fa-school"></i>
+              <strong>Education:</strong> Universitas IBI Kesatuan
+            </li>
+            <li>
+              <i class="fa-solid fa-book-open"></i>
+              <strong>Study:</strong> Information Technology (Bachelor’s Degree)
+            </li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <strong>Location:</strong> Kota Bogor, Indonesia
+            </li>
+          </ul>
+        </div>
+
+        <!-- Who I Am -->
+        <div class="about-box whoiam mb-6">
+          <h3 class="text-xl font-semibold mb-2">
+            <i class="fas fa-id-badge"></i> Who I Am
+          </h3>
+          <p>
+            Hi, I'm <strong>Reza Sinatria</strong>, a DevOps & Network Engineer
+            passionate about cloud infrastructure, automation, and secure
+            networking solutions.
+          </p>
+        </div>
+
+        <!-- My Approach -->
+        <div class="about-box approach mb-6">
+          <h3 class="text-xl font-semibold mb-2">
+            <i class="fas fa-cogs"></i> My Approach
+          </h3>
+          <p>
+            I design scalable, automated, and resilient systems by integrating
+            modern DevOps practices with a solid foundation in networking. I
+            thrive in environments that value collaboration, knowledge sharing,
+            and continuous growth.
+          </p>
+        </div>
+
+        <!-- Skills -->
+        <div class="about-box skills mb-6">
+          <h3 class="text-xl font-semibold mb-4">
+            <i class="fas fa-tools"></i> Skills
+          </h3>
+          <div class="skills-grid flex flex-wrap gap-4">
+            <img
+              src="icons/cisco.png"
+              alt="Cisco"
+              title="Cisco"
+              class="skill-img w-12 h-12"
+            />
+            <img
+              src="icons/mikrotik.png"
+              alt="Mikrotik"
+              title="Mikrotik"
+              class="skill-img w-12 h-12"
+            />
+            <img
+              src="icons/fortinet.png"
+              alt="Fortinet"
+              title="Fortinet"
+              class="skill-img w-12 h-12"
+            />
+            <img
+              src="icons/docker.png"
+              alt="Docker"
+              title="Docker"
+              class="skill-img w-12 h-12"
+            />
+            <img
+              src="icons/pyhton.png"
+              alt="Python"
+              title="Python"
+              class="skill-img w-12 h-12"
+            />
+            <img
+              src="icons/ubuntu.png"
+              alt="Linux"
+              title="Linux"
+              class="skill-img w-12 h-12"
+            />
+            <img
+              src="icons/aws.png"
+              alt="AWS"
+              title="AWS"
+              class="skill-img w-12 h-12"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <link rel="stylesheet" href="../CSS/project.css" />
+
+    <section id="projects" class="projects-section">
+      <h2><i class="fas fa-folder-open"></i> Projects</h2>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">
+          <i class="fas fa-th"></i> All
+        </button>
+        <button class="filter-btn" data-filter="networking">
+          <i class="fas fa-network-wired"></i> Networking
+        </button>
+        <button class="filter-btn" data-filter="devops">
+          <i class="fas fa-cogs"></i> DevOps
+        </button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Networking projects -->
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-ethernet project-icon"></i>
+          <h3>Cisco Lab</h3>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-shield-alt project-icon"></i>
+          <h3>MikroTik Firewall</h3>
+          <p>Secure firewall rules implementation.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-lock project-icon"></i>
+          <h3>Fortinet VPN</h3>
+          <p>Site-to-site VPN setup for secure access.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-lock project-icon"></i>
+          <h3>Fortinet VPN</h3>
+          <p>Site-to-site VPN setup for secure access.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-lock project-icon"></i>
+          <h3>Fortinet VPN</h3>
+          <p>Site-to-site VPN setup for secure access.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-lock project-icon"></i>
+          <h3>Fortinet VPN</h3>
+          <p>Site-to-site VPN setup for secure access.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+
+        <!-- DevOps projects -->
+        <div class="project-card" data-category="devops">
+          <i class="fab fa-docker project-icon"></i>
+          <h3>Docker CI/CD</h3>
+          <p>Automating builds with GitHub Actions.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="devops">
+          <i class="fas fa-server project-icon"></i>
+          <h3>Kubernetes Cluster</h3>
+          <p>Microservices deployment on K8s.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="devops">
+          <i class="fab fa-aws project-icon"></i>
+          <h3>AWS Infra</h3>
+          <p>Provision with Terraform on AWS.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-lock project-icon"></i>
+          <h3>Fortinet VPN</h3>
+          <p>Site-to-site VPN setup for secure access.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-lock project-icon"></i>
+          <h3>Fortinet VPN</h3>
+          <p>Site-to-site VPN setup for secure access.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+        <div class="project-card" data-category="networking">
+          <i class="fas fa-lock project-icon"></i>
+          <h3>Fortinet VPN</h3>
+          <p>Site-to-site VPN setup for secure access.</p>
+          <a href="#" class="project-link">View Details</a>
+        </div>
+      </div>
+    </section>
+    <script src="../JS/project.js"></script>
+
+    <link rel="stylesheet" href="../CSS/achievement.css" />
+
+    <section id="achievements" class="ach-section">
+      <div class="ach-container">
+        <header class="ach-header">
+          <h2><i class="fa-solid fa-trophy"></i> Achievements</h2>
+          <p class="ach-subtitle">
+            Selected certifications & awards. Click a card to zoom in.
+          </p>
+        </header>
+
+        <!-- GRID -->
+        <div class="ach-grid">
+          <!-- 1 -->
+          <article
+            class="ach-card"
+            data-title="BNSP"
+            data-front="images/sertifikat/BNSP.jpeg"
+          >
+            <div class="ach-thumb">
+              <img
+                src="images/sertifikat/BNSP.jpeg"
+                alt="certificate BNSP"
+                class="pe"
+              />
+            </div>
+            <div class="ach-meta">
+              <h3><i class="fa-brands fa-docker"></i> certificate BNSP</h3>
+              <p class="issuer"><em>Certified by PT Teknologi</em></p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2024</span
+              >
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article
+            class="ach-card"
+            data-title="Docker Fundamentals"
+            data-front="images/sertifikat/sertifikatdocker-1.png"
+          >
+            <div class="ach-thumb">
+              <img
+                src="images/sertifikat/sertifikatdocker-1.png"
+                alt="Docker Fundamentals"
+              />
+            </div>
+            <div class="ach-meta">
+              <h3><i class="fa-brands fa-docker"></i> Docker Fundamentals</h3>
+              <p class="issuer"><em>Certified by KodeKloud</em></p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2025</span
+              >
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article
+            class="ach-card"
+            data-title="Kubernetes Essentials"
+            data-front="images/sertifikat/kubernetes.png"
+          >
+            <div class="ach-thumb">
+              <img
+                src="images/sertifikat/kubernetes.png"
+                alt="Kubernetes Essentials"
+              />
+            </div>
+            <div class="ach-meta">
+              <h3><i class="fa-solid fa-server"></i> Kubernetes Essentials</h3>
+              <p class="issuer">
+                <em>Certified by PT Inovasi Digital Nusantara</em>
+              </p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2024</span
+              >
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <!-- Contoh card -->
+          <article
+            class="ach-card"
+            data-title="Configuration WAN"
+            data-front="images/sertifikat/jaringanwan.jpeg"
+            data-back="images/sertifikat/jaringanwan1.jpeg"
+          >
+            <!-- [TAMBAHAN] belakang -->
+            <div class="ach-thumb">
+              <img
+                src="images/sertifikat/jaringanwan.jpeg"
+                alt="Configuration WAN"
+              />
+            </div>
+            <div class="ach-meta">
+              <h3>
+                <i class="fas fa-network-wired"></i> Wide Area Netwok
+                Configuration
+              </h3>
+              <p class="issuer"><em>Certified by PT Max Samasta Group</em></p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2023</span
+              >
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article
+            class="ach-card"
+            data-title="Cisco Fudamental"
+            data-front="images/sertifikat/cisco.png"
+          >
+            <div class="ach-thumb">
+              <img src="images/sertifikat/cisco.png" alt="Cisco" />
+            </div>
+            <div class="ach-meta">
+              <h3><i class="fas fa-network-wired"></i> Cisco Fundamentals</h3>
+              <p class="issuer">
+                <em>Certified by PT Inovasi Digital Nusantara</em>
+              </p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2024</span
+              >
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article
+            class="ach-card"
+            data-title="Internship Certificate "
+            data-front="images/sertifikat/pkl.jpeg"
+          >
+            <div class="ach-thumb">
+              <img src="images/sertifikat/pkl.jpeg" alt="Internship" />
+            </div>
+            <div class="ach-meta">
+              <h3><i class="fas fa-network-wired"></i> Internship</h3>
+              <p class="issuer">
+                <em>Certified by Pesat Vocational High School</em>
+              </p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2024</span
+              >
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article
+            class="ach-card"
+            data-title="Web Server & Security Hardening V3 "
+            data-front="images/sertifikat/webserver.png"
+          >
+            <div class="ach-thumb">
+              <img src="images/sertifikat/webserver.png" alt="webserver" />
+            </div>
+            <div class="ach-meta">
+              <h3>
+                <i class="fa-solid fa-server"></i> Web Server & Security
+                Hardening V3
+              </h3>
+              <p class="issuer">
+                <em>Certified by PT Teknologi Server Indonesia</em>
+              </p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2024</span
+              >
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article
+            class="ach-card"
+            data-title="Lokal Area Network Configurtaion"
+            data-front="images/sertifikat/jaringanlokal1.jpeg"
+            data-back="images/sertifikat/jaringanlokal.jpeg"
+          >
+            <div class="ach-thumb">
+              <img src="images/sertifikat/jaringanlokal1.jpeg" alt="LAN" />
+            </div>
+            <div class="ach-meta">
+              <h3>
+                <i class="fas fa-network-wired"></i> Lokal Area Network
+                Configurtaion
+              </h3>
+              <p class="issuer">
+                <em>Certified by PT WAN Teknologi Internasional</em>
+              </p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2022</span
+              >
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article
+            class="ach-card"
+            data-title="Network Security With Fortigate"
+            data-front="images/sertifikat/fortinet.jpeg"
+            data-back="images/sertifikat/fortinet1.jpeg"
+          >
+            <div class="ach-thumb">
+              <img src="images/sertifikat/fortinet.jpeg" alt="fortinet" />
+            </div>
+            <div class="ach-meta">
+              <h3>
+                <i class="fas fa-network-wired"></i> Network Security With
+                Fortigate
+              </h3>
+              <p class="issuer">
+                <em>Certified by PT Dimensi Kreasi Nusantara</em>
+              </p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2024</span
+              >
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article
+            class="ach-card"
+            data-title="Metrapolitan Area Network Configuration"
+            data-front="images/sertifikat/jaringanman.jpeg"
+            data-back="images/sertifikat/jaringanman1.jpeg"
+          >
+            <div class="ach-thumb">
+              <img src="images/sertifikat/jaringanman.jpeg" alt="fortinet" />
+            </div>
+            <div class="ach-meta">
+              <h3>
+                <i class="fas fa-network-wired"></i> Metrapolitan Area Network
+                Configuration
+              </h3>
+              <p class="issuer">
+                <em>Certified by PT WAN Teknologi Internasional</em>
+              </p>
+              <span class="ach-badge"
+                ><i class="fa-solid fa-certificate"></i> 2024</span
+              >
+            </div>
+          </article>
+        </div>
+
+        <!-- PAGINATION -->
+        <div class="ach-pagination">
+          <button class="page-btn prev" aria-label="Previous">Previous</button>
+          <div class="page-numbers"><!-- injected by JS --></div>
+          <button class="page-btn next" aria-label="Next">Next</button>
+        </div>
+      </div>
+
+      <!-- MODAL -->
+      <!-- MODAL -->
+      <div class="ach-modal" id="achModal" aria-hidden="true">
+        <div class="ach-modal__backdrop" data-close></div>
+        <div class="ach-modal__dialog">
+          <button class="ach-modal__close" aria-label="Close" data-close>
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+
+          <img id="achModalImg" alt="Certificate preview" />
+          <div class="ach-modal__caption" id="achModalCaption"></div>
+
+          <!-- [TAMBAHAN] tombol prev & next -->
+          <button class="ach-modal__nav prev" id="achPrev">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <button class="ach-modal__nav next" id="achNext">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <!-- [END TAMBAHAN] -->
+        </div>
+      </div>
+    </section>
+    <script src="../JS/achievement.js"></script>
+
+    <link rel="stylesheet" href="../CSS/contact.css" />
+    <section class="contact-section">
+      <h2 class="contact-title">Contact Me</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <ul>
+            <li>
+              <i class="fas fa-phone"></i> Phone:
+              <a href="tel:+621234567890">+62 821 1723 1605</a>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i> Email:
+              <a href="mailto:mrezasinatria@gmail.com"
+                >mrezasinatria@gmail.com</a
+              >
+            </li>
+            <li>
+              <i class="fab fa-instagram"></i> Instagram:
+              <a href="https://instagram.com/ejaa_30" target="_blank"
+                >ejaa_30</a
+              >
+            </li>
+            <li>
+              <i class="fab fa-linkedin"></i> LinkedIn:
+              <a href="https://linkedin.com/in/rezasinatria" target="_blank"
+                >rezasinatria</a
+              >
+            </li>
+            <li>
+              <i class="fab fa-github"></i> GitHub:
+              <a href="https://github.com/yourusername" target="_blank"
+                >github.com/yourusername</a
+              >
+            </li>
+          </ul>
+
+          <!-- Icon bar bawah -->
+          <div class="social-icons">
+            <a href="tel:+62821 1723 1605"><i class="fas fa-phone"></i></a>
+            <a href="mailto:mrezasinatria@gmail.com"
+              ><i class="fas fa-envelope"></i
+            ></a>
+            <a href="https://instagram.com/ejaa_30" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="https://github.com/yourusername" target="_blank"
+              ><i class="fab fa-github"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="contact-image">
+          <img src="icons/robots.png" alt="Robot" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Scripts ===== -->
+    <script src="./JS/main.js"></script>
+    <script src="./JS/achievement.js"></script>
+    <script src="./JS/project.js"></script>
+  </body>
+</html>
