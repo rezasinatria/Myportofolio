@@ -11,12 +11,7 @@ window.addEventListener("scroll", function () {
 
 // Typing effect
 const typingElement = document.getElementById("typing");
-const roles = [
-  "DevOps Engineer",
-  "Cloud Architect",
-  "Automation Builder",
-  "Docker & Kubernetes Enthusiast",
-];
+const roles = ["Network Engineer", "IT Support"];
 let roleIndex = 0;
 let charIndex = 0;
 let typingSpeed = 100;
