@@ -7,6 +7,26 @@ window.addEventListener("scroll", function () {
     navbar.classList.remove("scrolled");
   }
 });
+
+// Tambahkan di file JS atau sebelum </body>
+document
+  .querySelector(".mobile-menu-btn")
+  .addEventListener("click", function () {
+    const mobileMenu = document.querySelector(".mobile-menu");
+    mobileMenu.classList.toggle("active");
+
+    // Tutup menu jika klik di luar
+    document.addEventListener("click", function closeMenu(e) {
+      if (
+        !mobileMenu.contains(e.target) &&
+        !document.querySelector(".mobile-menu-btn").contains(e.target)
+      ) {
+        mobileMenu.classList.remove("active");
+        document.removeEventListener("click", closeMenu);
+      }
+    });
+  });
+
 // Navbar end
 
 // Typing effect

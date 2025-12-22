@@ -96,3 +96,290 @@
   filter: drop-shadow(0 0 20px #00ffcc);
   transition: 0.3s;
 }
+
+/* ====== CONTACT SECTION MOBILE ====== */
+
+/* Tablet (max-width: 1024px) */
+@media only screen and (max-width: 1024px) {
+  .contact-container {
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .contact-info {
+    padding: 25px;
+    max-width: 450px;
+  }
+
+  .contact-info h2 {
+    font-size: 2.2rem;
+  }
+}
+
+/* Tablet & Mobile (max-width: 768px) */
+@media only screen and (max-width: 768px) {
+  .contact-section {
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+
+  .contact-title {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+
+  /* Ubah layout menjadi kolom */
+  .contact-container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 0;
+  }
+
+  .contact-info {
+    width: 100%;
+    max-width: 500px;
+    padding: 25px 20px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .contact-info h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+  }
+
+  /* List items lebih rapi */
+  .contact-info ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .contact-info ul li {
+    margin: 0;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 300px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0, 255, 200, 0.1);
+  }
+
+  .contact-info ul li:last-child {
+    border-bottom: none;
+  }
+
+  .contact-info ul li i {
+    width: 24px;
+    text-align: center;
+    margin-right: 15px;
+    font-size: 1.2rem;
+  }
+
+  /* Social icons */
+  .social-icons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .social-icons a {
+    font-size: 1.6rem;
+    margin-right: 0;
+    padding: 10px;
+  }
+
+  /* Image section */
+  .contact-image {
+    order: -1; /* Pindah gambar ke atas */
+  }
+
+  .contact-image img {
+    max-width: 250px;
+    height: auto;
+  }
+}
+
+/* Mobile Medium (max-width: 600px) */
+@media only screen and (max-width: 600px) {
+  .contact-section {
+    padding: 0 10px;
+  }
+
+  .contact-title {
+    font-size: 1.6rem;
+  }
+
+  .contact-info {
+    padding: 20px 15px;
+  }
+
+  .contact-info h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+
+  .contact-info ul li {
+    font-size: 1rem;
+    max-width: 280px;
+    padding: 10px 0;
+  }
+
+  .contact-info ul li i {
+    width: 20px;
+    margin-right: 12px;
+    font-size: 1.1rem;
+  }
+
+  .social-icons {
+    gap: 15px;
+  }
+
+  .social-icons a {
+    font-size: 1.5rem;
+    padding: 8px;
+  }
+
+  .contact-image img {
+    max-width: 220px;
+  }
+}
+
+/* Mobile Small (max-width: 480px) */
+@media only screen and (max-width: 480px) {
+  .contact-title {
+    font-size: 1.5rem;
+  }
+
+  .contact-info {
+    padding: 18px 12px;
+    border-radius: 10px;
+  }
+
+  .contact-info h2 {
+    font-size: 1.6rem;
+  }
+
+  .contact-info ul {
+    gap: 15px;
+  }
+
+  .contact-info ul li {
+    font-size: 0.95rem;
+    padding: 8px 0;
+  }
+
+  .contact-info a {
+    font-size: 0.95rem;
+  }
+
+  .contact-info ul li i {
+    font-size: 1rem;
+    margin-right: 10px;
+  }
+
+  .social-icons {
+    margin-top: 25px;
+    gap: 12px;
+  }
+
+  .social-icons a {
+    font-size: 1.4rem;
+  }
+
+  .contact-image img {
+    max-width: 200px;
+  }
+}
+
+/* Mobile Extra Small (max-width: 360px) */
+@media only screen and (max-width: 360px) {
+  .contact-title {
+    font-size: 1.4rem;
+  }
+
+  .contact-info h2 {
+    font-size: 1.5rem;
+  }
+
+  .contact-info ul li {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+    padding: 12px 0;
+  }
+
+  .contact-info ul li i {
+    margin-right: 0;
+    margin-bottom: 5px;
+    font-size: 1.2rem;
+  }
+
+  .contact-info ul li span {
+    display: block;
+  }
+
+  .social-icons {
+    gap: 10px;
+  }
+
+  .social-icons a {
+    font-size: 1.3rem;
+    padding: 6px;
+  }
+
+  .contact-image img {
+    max-width: 180px;
+  }
+}
+
+/* Landscape Mobile */
+@media only screen and (max-height: 600px) and (orientation: landscape) {
+  .contact-section {
+    margin: 15px auto;
+  }
+
+  .contact-container {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .contact-info {
+    padding: 15px;
+  }
+
+  .contact-image {
+    order: 0;
+  }
+
+  .contact-image img {
+    max-width: 180px;
+  }
+}
+
+/* Touch device optimization */
+@media (hover: none) and (pointer: coarse) {
+  .contact-info a:hover {
+    color: #00c3ff;
+  }
+
+  .social-icons a:hover {
+    transform: none;
+  }
+
+  .social-icons a:active {
+    transform: scale(1.1);
+  }
+
+  .contact-image img:hover {
+    filter: none;
+  }
+
+  .contact-image img:active {
+    filter: drop-shadow(0 0 15px #00ffcc);
+  }
+}

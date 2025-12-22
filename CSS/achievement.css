@@ -298,3 +298,300 @@
 .ach-modal__nav.next {
   right: 15px;
 }
+
+/* ====== ACHIEVEMENTS SECTION MOBILE ====== */
+
+/* Tablet (max-width: 1000px) */
+@media only screen and (max-width: 1000px) {
+  .ach-section {
+    padding: 60px 0;
+  }
+
+  .ach-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .ach-header h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Tablet & Mobile (max-width: 768px) */
+@media only screen and (max-width: 768px) {
+  .ach-section {
+    padding: 50px 0;
+    background: radial-gradient(
+        800px 300px at -5% -5%,
+        rgba(0, 255, 194, 0.07),
+        transparent 60%
+      ),
+      radial-gradient(
+        700px 250px at 105% 0%,
+        rgba(0, 157, 255, 0.07),
+        transparent 60%
+      ),
+      #111a23;
+  }
+
+  .ach-container {
+    width: min(1200px, 95%);
+    padding: 0 15px;
+  }
+
+  .ach-header {
+    text-align: center;
+  }
+
+  .ach-header h2 {
+    font-size: 1.8rem;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .ach-subtitle {
+    font-size: 0.95rem;
+    margin-top: 8px;
+    line-height: 1.4;
+  }
+
+  /* Grid jadi 2 kolom */
+  .ach-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 30px;
+  }
+
+  .ach-card {
+    border-radius: 16px;
+    margin-bottom: 0;
+  }
+
+  .ach-thumb {
+    aspect-ratio: 16/9;
+  }
+
+  .ach-meta {
+    padding: 12px 14px;
+  }
+
+  .ach-meta h3 {
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+
+  .ach-badge {
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    margin-top: 6px;
+  }
+
+  /* Pagination mobile */
+  .ach-pagination {
+    margin-top: 30px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .page-btn {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+
+  .page-numbers {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .page-numbers button {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    min-width: 36px;
+  }
+}
+
+/* Mobile Medium (max-width: 640px) */
+@media only screen and (max-width: 640px) {
+  .ach-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 30px auto 0;
+  }
+
+  .ach-card {
+    border-radius: 14px;
+  }
+
+  .ach-thumb {
+    aspect-ratio: 16/9;
+  }
+
+  /* Issuer text lebih kecil */
+  .issuer {
+    font-size: 0.8rem;
+    margin-top: 2px;
+  }
+
+  /* Modal mobile */
+  .ach-modal__dialog {
+    width: 95%;
+    margin: 0 10px;
+    border-radius: 12px;
+  }
+
+  .ach-modal__dialog img {
+    max-height: 70vh;
+  }
+
+  .ach-modal__close {
+    width: 36px;
+    height: 36px;
+    top: 8px;
+    right: 8px;
+  }
+
+  .ach-modal__nav {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    font-size: 1.2rem;
+  }
+
+  .ach-modal__caption {
+    padding: 8px 12px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile Small (max-width: 480px) */
+@media only screen and (max-width: 480px) {
+  .ach-section {
+    padding: 40px 0;
+  }
+
+  .ach-header h2 {
+    font-size: 1.6rem;
+    gap: 8px;
+  }
+
+  .ach-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .ach-grid {
+    gap: 14px;
+  }
+
+  .ach-card:hover {
+    transform: translateY(-2px);
+  }
+
+  .ach-meta h3 {
+    font-size: 0.95rem;
+  }
+
+  .inline-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .ach-badge {
+    font-size: 0.75rem;
+    padding: 2px 6px;
+  }
+
+  /* Pagination lebih compact */
+  .ach-pagination {
+    gap: 6px;
+  }
+
+  .page-btn {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    border-radius: 10px;
+  }
+
+  .page-numbers button {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+    min-width: 32px;
+  }
+}
+
+/* Mobile Extra Small (max-width: 360px) */
+@media only screen and (max-width: 360px) {
+  .ach-container {
+    padding: 0 10px;
+  }
+
+  .ach-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .ach-grid {
+    gap: 12px;
+  }
+
+  .ach-card {
+    border-radius: 12px;
+  }
+
+  .ach-meta {
+    padding: 10px 12px;
+  }
+
+  .ach-modal__nav {
+    width: 36px;
+    height: 36px;
+    padding: 6px;
+    font-size: 1rem;
+  }
+
+  .ach-modal__close {
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Landscape Mobile */
+@media only screen and (max-height: 600px) and (orientation: landscape) {
+  .ach-section {
+    padding: 30px 0;
+  }
+
+  .ach-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .ach-card {
+    min-height: 120px;
+  }
+
+  .ach-modal__dialog {
+    width: 90%;
+  }
+
+  .ach-modal__dialog img {
+    max-height: 80vh;
+  }
+}
+
+/* Touch device optimization */
+@media (hover: none) and (pointer: coarse) {
+  .ach-card:hover {
+    transform: none;
+  }
+
+  .ach-card:active {
+    transform: scale(0.98);
+  }
+
+  .page-btn:active,
+  .page-numbers button:active,
+  .ach-modal__nav:active,
+  .ach-modal__close:active {
+    transform: scale(0.95);
+  }
+}
